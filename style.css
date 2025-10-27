@@ -1,0 +1,72 @@
+/* General Page Styling */
+body {
+  font-family: Arial,  sans-serif;
+  background-color: #f7f9fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container Box */
+.container {
+  background-color: lightblue;
+  padding: 25px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  color: rebeccapurple;
+}
+
+/* Label Text */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Input Fields and Dropdown */
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Submit Button */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: darkgreen;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: lightseagreen;
+}
+
+/* Success and Error Messages */
+.success {
+  color: green;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
